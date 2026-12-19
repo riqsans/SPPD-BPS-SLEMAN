@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- BPS Logo Placeholder - Replace with official logo -->
+  <!-- Shield shape -->
+  <path d="M100 10 L180 50 L180 130 Q180 190 100 220 Q20 190 20 130 L20 50 Z" fill="#1a56db" stroke="#0e3ba0" stroke-width="2"/>
+  <!-- Inner shield -->
+  <path d="M100 25 L170 60 L170 125 Q170 180 100 208 Q30 180 30 125 L30 60 Z" fill="#ffffff"/>
+  <!-- Globe circle -->
+  <circle cx="100" cy="110" r="50" fill="none" stroke="#1a56db" stroke-width="3"/>
+  <ellipse cx="100" cy="110" rx="25" ry="50" fill="none" stroke="#1a56db" stroke-width="2"/>
+  <line x1="50" y1="110" x2="150" y2="110" stroke="#1a56db" stroke-width="2"/>
+  <line x1="100" y1="60" x2="100" y2="160" stroke="#1a56db" stroke-width="2"/>
+  <!-- Curve lines on globe -->
+  <path d="M55 85 Q100 95 145 85" fill="none" stroke="#1a56db" stroke-width="1.5"/>
+  <path d="M55 135 Q100 125 145 135" fill="none" stroke="#1a56db" stroke-width="1.5"/>
+  <!-- Star on top -->
+  <polygon points="100,30 104,42 117,42 107,50 110,62 100,55 90,62 93,50 83,42 96,42" fill="#f59e0b"/>
+  <!-- BPS Text -->
+  <text x="100" y="200" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1a56db" text-anchor="middle">BPS</text>
+</svg>
